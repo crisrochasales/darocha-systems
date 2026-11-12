@@ -12,7 +12,8 @@ O projeto utiliza HTML, CSS e JavaScript simples, sem dependências de compilaç
 
 | Ficheiro | Finalidade |
 | --- | --- |
-| `index.html` | Página inicial, serviços em destaque e área de atendimento |
+| `index.html` | Portal institucional com duas áreas de igual destaque: Marine e Aircraft |
+| `marine.html` | Landing page marítima preservada da página inicial anterior |
 | `services.html` | Serviços de eletricidade marítima |
 | `aircraft-troubleshooting.html` | Aircraft Electrical & Avionics Troubleshooting, âmbito regulamentar e contacto |
 | `power-systems.html` | Sistemas de energia e equipamentos de fabricantes |
@@ -63,3 +64,16 @@ Não anunciar aprovação de retorno ao serviço nem manutenção independente s
 - O acesso aeronáutico usa a mesma linguagem tipográfica da marca: **AIRCRAFT** em branco, **TROUBLESHOOTING** em azul e **ELECTRICAL & AVIONICS** na linha inferior. Em desktop, fica no centro do cabeçalho; em celulares permanece visível numa segunda faixa fixa abaixo do logótipo, sem abrir o menu.
 - A página inicial retoma a versão centrada em serviços marítimos, com a assinatura **AVIATION-INSPIRED PRECISION / Marine Electrical Expertise.** e foco em troubleshooting.
 - Os links com âncoras respeitam a altura do cabeçalho fixo, incluindo a altura extra da faixa aeronáutica no celular.
+
+## Portal de duas divisões (preview)
+
+A raiz `/preview-darocha/index.html` mostra **Marine Electrical Systems** e **Aircraft Electrical & Avionics** em painéis de igual tamanho e importância, lado a lado em desktop e empilhados no celular. Cada painel é um link completo.
+
+- `marine.html`: antiga home marítima, incluindo `AVIATION-INSPIRED PRECISION / Marine Electrical Expertise.`, serviços e destaque a troubleshooting.
+- `aircraft-troubleshooting.html`: landing page aeronáutica, com os limites regulatórios aplicáveis e ligação ao contacto.
+- Logótipos nos cabeçalhos das páginas internas levam ao portal `index.html`. O item `Marine Home` do menu leva a `marine.html`.
+- Os painéis do portal usam grafismos abstratos de diagnóstico, **não fotografias de instalações ou trabalhos reais**.
+- O cabeçalho fixo e a ligação aeronáutica das páginas internas são mantidos. O portal tem um cabeçalho institucional independente.
+- Isto é apenas uma alteração na branch `development/site-refinement-v3`; o domínio de produção não deve ser modificado antes da aprovação.
+
+Antes da publicação definitiva no domínio principal, avaliar SEO, URLs antigas, `301` quando necessário, sitemap e percursos de navegação.
