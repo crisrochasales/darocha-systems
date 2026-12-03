@@ -13,7 +13,7 @@ document.querySelector('#quote-form')?.addEventListener('submit', function (e) {
 
   const f = new FormData(this);
   const body = [...f].map(([k, v]) => k + ': ' + v).join('\n');
-  const subject = 'Marine electrical quote request - ' + (f.get('name') || 'Website');
+  const subject = 'Technical Services quote request - ' + (f.get('name') || 'Website');
   const s = document.getElementById('form-status');
 
   s.hidden = false;
